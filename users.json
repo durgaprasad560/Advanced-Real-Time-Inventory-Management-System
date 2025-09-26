@@ -1,0 +1,4 @@
+{
+  "alice": {"password": "password123"},
+  "bob": {"password": "qwerty"}
+}
