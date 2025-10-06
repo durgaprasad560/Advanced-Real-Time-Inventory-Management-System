@@ -1,1 +1,44 @@
-{}
+{
+  "755e162e-936f-4e0f-980d-40589c90f231": {
+    "username": "bob",
+    "item_id": "item1",
+    "quantity": 1,
+    "timestamp": 1759229969.045471
+  },
+  "ddb328af-d64a-48cf-8176-03ad626d06ce": {
+    "username": "bob",
+    "item_id": "item2",
+    "quantity": 5,
+    "timestamp": 1759230158.0143306
+  },
+  "72fb6b0a-8b75-4248-8ca4-4265fb154904": {
+    "username": "raju",
+    "item_id": "item1",
+    "quantity": 3,
+    "timestamp": 1759250782.214545
+  },
+  "23e66214-a46f-4411-b18c-106a46005660": {
+    "username": "raju",
+    "item_id": "item1",
+    "quantity": 10,
+    "timestamp": 1759250795.9108222
+  },
+  "d8c5caf0-ddc5-4cf2-98fe-e97ce21ba40c": {
+    "username": "raju",
+    "item_id": "item5",
+    "quantity": 10,
+    "timestamp": 1759253198.780483
+  },
+  "601698fd-4839-4c6d-9b26-150d692b940b": {
+    "username": "raju",
+    "item_id": "item5",
+    "quantity": 12,
+    "timestamp": 1759253340.3441322
+  },
+  "4b491339-feda-4250-8982-ff45c593a333": {
+    "username": "raju",
+    "item_id": "item4",
+    "quantity": 10,
+    "timestamp": 1759253581.4267738
+  }
+}

@@ -1,4 +1,24 @@
 {
-  "alice": {"password": "password123"},
-  "bob": {"password": "qwerty"}
+  "bob": {
+    "password": "scrypt:32768:8:1$RaBtZenK1DhNRnKe$2963b4afedd14ac615db09c1db03dd41e799a28cde96e48f687ebd8119933ab7ba07e4827b9faf403c5c0e488cc62c34ba29a64d2ae0c57acfb4d203f5799258",
+    "is_logged_in": false
+  },
+  "durga": {
+    "password": "scrypt:32768:8:1$8hTr8cpaShCwPFkJ$d2f73fa04b3af9ea545a4b9d3e045ac0cbc998ee76973e9041dcde5273cec00872f48edfa1fc846a6e74d25de458d405b3e9ac7399a8ad21d62b591e47d339ff",
+    "is_logged_in": true,
+    "last_login": "Mon Oct  6 14:34:20 2025"
+  },
+  "raju": {
+    "password": "scrypt:32768:8:1$K9D5lBY9oEGqaIZl$d9bde101cba6b5697afb5a78f6c0c4da1c19d8de4682c31e01685cf9976259db872719a95cbd5f3393bed05dea2b78d8a9a617182d3844443f5424fb5964fa69",
+    "is_logged_in": true,
+    "last_login": "Mon Oct  6 13:26:07 2025"
+  },
+  "men": {
+    "password": "scrypt:32768:8:1$RQ5qQbORvg1OUS4p$2d96fd1e05439f35da77a04f2991efabc599a01d88ac6a0fd7bb8e1a069aaf38616c0529c4ff831877b0e0856364b22b8c73f044bceea93fec5ae923558b82c8",
+    "is_logged_in": true,
+    "last_login": "Tue Sep 30 22:14:02 2025"
+  },
+  "won": {
+    "password": "scrypt:32768:8:1$0CqN9zqzuPrWx72o$8546e2f5468d6c1336969e59e12abcaec6ab79216d30d851bb6f082ca042f20e8b3371cb52f35e29d57840c185715fcd00975ed70aaacaa709cb271a2cfda9bc"
+  }
 }

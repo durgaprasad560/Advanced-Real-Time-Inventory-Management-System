@@ -1,4 +1,4 @@
-# Jirathon: Inventory and Order Management System
+<!-- # Jirathon: Inventory and Order Management System
 
 This is a buggy Python/Flask project for the Jirathon event. Students will fix predefined bugs (see `BUGS.md`) as part of a project-based learning activity.
 
@@ -51,4 +51,4 @@ pip install flask werkzeug
 - Clone the repo.
 - Review `BUGS.md` for the list of bugs.
 - Investigate and fix bugs in the codebase.
-- Submit your fixes for review!
+- Submit your fixes for review! -->
